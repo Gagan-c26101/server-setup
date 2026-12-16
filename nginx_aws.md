@@ -260,7 +260,7 @@ psql -h localhost -U jocky_user -d jocky_db
 
 ## 13. Run go via build  
 ```
-cd /home/prakash/JockyTrading
+cd /home/your-linux-user/JockyTrading
 go build -o jockyTradingApp main.go
 
 sudo mv jockyTradingApp /usr/local/bin/
@@ -274,8 +274,8 @@ Description=Jocky Trading Go App
 After=network.target
 
 [Service]
-User=prakash
-WorkingDirectory=/home/prakash/JockyTrading
+User=your-linux-user
+WorkingDirectory=/home/your-linux-user/JockyTrading
 ExecStart=/usr/local/bin/jockyTradingApp
 Restart=always
 RestartSec=5
