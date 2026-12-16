@@ -171,7 +171,8 @@ sudo systemctl status mongod
 
 dump db
 
-mongodump --uri='mongodb://spots:$JPKasdfwe4345ttfgd5ty56jh8uuh78hw5ch@18.61.119.154:27017/admin'
+# Set MONGODB_URI in your shell or secret manager; do not commit the connection string.
+mongodump --uri="$MONGODB_URI"
 
 restore db with name 
 
